@@ -4,7 +4,7 @@ Software Engineer | Full-Stack & Backend Development | Applied AI
 
 Computer Science undergraduate focused on building full-stack products, backend services, real-time applications and AI-powered systems.
 
-"GitHub" (https://github.com/ashwinee1702) · "LinkedIn" (https://linkedin.com/in/ashwinee-s-s)
+"LinkedIn" (https://linkedin.com/in/ashwinee-s-s)
 
 ---
 
